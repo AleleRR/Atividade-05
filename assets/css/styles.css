@@ -1,0 +1,55 @@
+.body {
+    background-color: hsl(0, 0%, 0%);
+    margin: 0;
+    padding: 30px;
+}
+
+.Netlogo {
+    max-width: 100%;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-text {
+    display: flex;
+    justify-content: space-between;
+}
+
+.navbar {
+    border-radius: 8px;
+}
+
+.navbarA > h1 {
+    color: white;
+}
+
+.nav-item {
+    border: 1px;
+}
+
+.form {
+    margin-top: 15px;
+}
+
+.form-control {
+    border-radius: 3px 0px 0px 3px;
+}
+
+.form .btn {
+    border-radius: 0px 3px 3px 0px;
+    width: 45px;
+}
+
+.card-body a {
+    align-self: flex-start;
+}
